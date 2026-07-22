@@ -1,2 +1,1 @@
-# fastdl
-FastDL for Floppa's TF2 Servers.
+This is a FastDL hosted on GitHub for Floppa's TF2 servers.
